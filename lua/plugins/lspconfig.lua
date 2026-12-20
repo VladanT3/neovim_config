@@ -49,6 +49,7 @@ do
     -- Enable the following language servers
     ---@type table<string, vim.lsp.Config>
     local servers = {
+        clangd = {},
         gopls = {
             filetypes = { "go", "gomod", "gosum" },
             settings = {
