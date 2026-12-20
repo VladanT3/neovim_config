@@ -9,7 +9,8 @@ do
                 lua = false,
                 python = false,
                 go = false,
-                c = true,
+                c = false,
+                cpp = false,
             }
             if enabled_filetypes[vim.bo[bufnr].filetype] then
                 return { timeout_ms = 500 }
